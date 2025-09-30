@@ -1,0 +1,15 @@
+#editableTable {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+#editableTable th,
+#editableTable td {
+    width: 60px;
+    height: 60px;
+    border: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    vertical-align: middle;
+}

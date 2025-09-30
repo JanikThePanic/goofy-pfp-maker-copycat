@@ -1,0 +1,23 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+    </head>
+    <body>
+        i got bored at work and day was slow and got curious how gh makes those pfps
+        <table id="editableTable">
+        </table>
+
+        <!-- button to make pfp w two inputs for height and width -->
+        Height: <input type="number" id="heightInput" value="7" min="1" max="1000">
+        Width: <input type="number" id="widthInput" value="7" min="1" max="1000">
+        <button id="makePfpButton" onclick="loadPfp(
+            parseInt(document.getElementById('heightInput').value, 10), 
+            parseInt(document.getElementById('widthInput').value, 10)
+        )">Make PFP</button>
+
+        <!-- save as png -->
+        <button id="savePngButton" onclick="saveTableAsPng()">Save as PNG</button>
+    </body>
+</html>
